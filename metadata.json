@@ -1,0 +1,6 @@
+{
+  "name": "EngMath Studio",
+  "description": "Interactive scratch-to-mastery course covering Engineering Mathematics-I MATLAB Units 3 & 4: PDEs, 1D Heat Equation, Gamma & Beta Functions, and Series Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
